@@ -1,35 +1,26 @@
-# EvalOpt
+# EvalOpt Microsoft Technical Report
 
-**Evolving Evaluators for Open-Ended Tasks with Human Feedback**
+This repository contains the Microsoft technical-report edition of
+**EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback**.
+The original ICLR-formatted manuscript remains available in the Git history.
 
-This repository contains the ICLR 2027 manuscript source.
-The paper studies how feedback from people can be used to evolve executable
-evaluation programs for open-ended generation tasks.
+The page design, title card, typography, header, colors, and bibliography layout
+follow the Microsoft technical-report edition of ReDeck in
+/data/muzhao/projects/ReDeck-MSFT.
 
-## Build
+The title page contains the public author and affiliation metadata.
 
-The manuscript requires GNU Make and a TeX Live installation containing
-`pdflatex` and `bibtex`.
+Build with:
 
 ```bash
-make clean && make
+make
 ```
 
-The build writes intermediate files to `build/` and generates `paper.pdf` at the
-repository root. The generated PDF is intentionally not tracked because
-Overleaf's GitHub synchronization only maintains manuscript source files. The
-entry point is `main.tex`.
 
-## Repository layout
+Validated output
 
-- `sections/`: manuscript sections and appendix
-- `figures/`: LaTeX figure sources and rendered figure assets
-- `references.bib`: bibliography
-- `iclr2027_conference.sty` and `iclr2027_conference.bst`: conference style
-
-## Scope
-
-This is a manuscript repository, not the complete experiment artifact. It does
-not include the full training/evaluation implementation, model-service
-configuration, or raw experiment records. The paper and appendix document the
-method, aggregate results, and evaluation protocols available in this bundle.
+- PDF: `main.pdf`
+- Format: A4, single-column Microsoft Research technical report
+- Length: 42 pages
+- Validation: Tectonic full build; no undefined citations or references
+- Minor remaining layout warnings: maximum observed overfull line about 5.6 pt
